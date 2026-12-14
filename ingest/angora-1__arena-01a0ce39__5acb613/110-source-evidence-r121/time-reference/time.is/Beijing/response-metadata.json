@@ -1,0 +1,13 @@
+{
+  "request_url": "https://time.is/Beijing?view=angora-r121",
+  "chunkIndex": 0,
+  "status": "success",
+  "title": "Beijing: 17:21",
+  "hasMore": false,
+  "totalChunks": 1,
+  "image": "https://time.is/img/shareable/time_is_110011.png",
+  "visible_time_literal": "Monday, 14 December, 2026; 17:21:56 Beijing",
+  "utc_conversion": "2026-12-14T09:21:56+00:00",
+  "beijing_iso": "2026-12-14T17:21:56+08:00",
+  "provenance": "Tool-visible markdown manually transcribed, not raw HTTP response bytes. Dynamically rendered display does not calibrate historical message timestamps."
+}

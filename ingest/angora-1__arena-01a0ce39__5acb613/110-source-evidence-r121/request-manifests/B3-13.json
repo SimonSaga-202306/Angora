@@ -1,0 +1,9 @@
+{
+  "id": "B3-13",
+  "kind": "fetch_page",
+  "status": "success",
+  "target": "https://kouteknopark.com/firma-detay?id=50",
+  "actual_request_time": null,
+  "observed_session_date_utc": "2026-12-14",
+  "evidence_path": "ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch3-angora-and-prior-work-capture.md"
+}

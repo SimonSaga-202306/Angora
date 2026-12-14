@@ -1,0 +1,23 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "613941501ba64cf99139f3b1886273e6",
+  "type": "event",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:33:10.672554+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "supplied_file",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "/home/user/Angora/ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/request-manifests/B3-10.json",
+  "supersedes_record_id": null,
+  "note": "One r121 request per manifest; output is tool-visible summary/capture or recorded failure. Session date 2026-12-14 UTC.",
+  "event_kind": "tool_request_observation",
+  "outcome": "copied",
+  "files": {
+    "event.bin": {
+      "bytes": 319,
+      "sha256": "a28c7f2b3ac82b7b3054ecb8625fd0e7cfd85d1bc15a758aa9541148f183bcf1"
+    }
+  }
+}

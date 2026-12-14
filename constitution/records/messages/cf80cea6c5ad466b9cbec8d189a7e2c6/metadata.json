@@ -1,0 +1,23 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "cf80cea6c5ad466b9cbec8d189a7e2c6",
+  "type": "message",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:22:24.015523+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "manual_transcription",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "constitution/inbox/assistant-messages/r120-final-0005.txt",
+  "supersedes_record_id": null,
+  "note": "r120 \u6700\u7ec8\u53ef\u89c1\u7b54\u590d\u8865\u5f55\uff1b\u4eba\u5de5\u8f6c\u5b58\u975e\u5e73\u53f0\u534f\u8bae\u539f\u5b57\u8282\uff0c\u7cbe\u786e\u53d1\u9001\u65f6\u523b\u672a\u77e5\u3002",
+  "role": "assistant",
+  "outcome": "copied",
+  "files": {
+    "message.bin": {
+      "bytes": 7079,
+      "sha256": "f7570780f508b2cdeb6f781eb501443b2c609b565dc606245a658c284bb84e0d"
+    }
+  }
+}

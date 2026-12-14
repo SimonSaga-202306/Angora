@@ -1,0 +1,23 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "303a3692ba224f309671742d8f260771",
+  "type": "event",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:33:11.973227+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "supplied_file",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "/home/user/Angora/ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/issues-and-verification-r121.md",
+  "supersedes_record_id": null,
+  "note": "r121 issues, boundary compliance, and four resolved prior-work corrections (Yifengda identity, EW-S53928QM ports, angorateknoloji.com exclusion, EGM 2020-12-11 date fix).",
+  "event_kind": "issue_or_verification",
+  "outcome": "copied",
+  "files": {
+    "event.bin": {
+      "bytes": 1693,
+      "sha256": "135b711f52a539e33c19ae59c9b7107fae290fd85a5ec02b95f2529356022502"
+    }
+  }
+}

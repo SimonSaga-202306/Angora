@@ -1,0 +1,42 @@
+首先再次为此前在 r119 及本轮进度 `r120-progress-0002.txt` 中**误将 `2026-10-26 UTC` 当作当前会话日期并声称与 `2026-11-22` 冲突**正式致歉并更正。
+
+### 一、已完成的日期纠错与可追溯修订（v3）
+
+1. **正确时间口径**（见 [`constitution/issues/r119-r120-date-correction-v3.md`](constitution/issues/r119-r120-date-correction-v3.md) 与已发送入账的致歉纠错消息 [`constitution/inbox/assistant-messages/r120-date-correction-0004.txt`](constitution/inbox/assistant-messages/r120-date-correction-0004.txt)）：
+   - **当前会话日期为 `2026-11-22 UTC`**，与 r119 采集的 time.is 北京时间 `2026-11-22 15:09:20`（换算 `07:09:20 UTC`）完全相容。
+   - `2026-10-26` 既不是当前会话日期，也不是用户指定的截止日。
+   - 来源中的 `2026-10-28`、`2026-10-30`、`2026-10-31` 均**早于当前日期 `2026-11-22 UTC`**（不再按“晚于会话日期”排除，但媒体同源依赖 ELDER 与商会 PDF 局部差异仍须按来源边界核实，且媒体并未列 Angora 获奖）。
+   - 土耳其商事公报首页（P13）自标自 **`2026-12-01`** 起的登录规则变更相对 `2026-11-22 UTC` **仍属未来**。
+   - 历史消息真实收发时刻依然未知，不以系统墙钟或动态网页倒填；旧文件名中的 `-2026-10-26`／`-2026-10-21` 不是历史发送或采集时间。
+2. **保留旧版与可追溯修订**：
+   - 错误消息 `r120-progress-0002.txt`（记录 `00a4b33c4787485ab40a68c242a91d90`，已由 `baa6fd746f5f45bd88081adb04286de5` 取代）、`r120-time-conversion-clarification.md`（事件 `3d38b1e37ed14ae6b266a9c4785bc61e`，已由 v3 事件取代）、r119 v1/v2 说明、`r120` 原研究计划（另建 [`date-scope-correction-v3.md`](ingest/angora-1__arena-01a0ce39__5acb613/106-source-evidence-r120/date-scope-correction-v3.md) 覆盖）、以及修改前的 17 份 r119 文件和上版 `constitution/README.md` 均逐字节保留于 [`constitution/history/r119-before-v3/`](constitution/history/r119-before-v3/) 与 [`constitution/history/README-before-r120-a4b27d9.md`](constitution/history/README-before-r120-a4b27d9.md)。
+   - 已按 v3 修订 r119 来源目录、结论锚、问题说明、README、`P01/P02/P09/P12/P13` 元数据、`compare_claims.py`、`claims-comparison-result.json`、主报告、订单附录、主体映射、单主体备忘与审计；同时将 r119 未发出的草稿规范移至 [`constitution/drafts/r119-final-0006.unsent.txt`](constitution/drafts/r119-final-0006.unsent.txt) 并留存事件。
+
+---
+
+### 二、本轮（r120）业务与主体研究结果
+
+**核心结论不变：Angora Networks 法人主体仍未确认**，未取得官方工商登记原件。本轮共执行 **48 次请求**（32 次公开搜索 `Q01`–`Q32`、8 次网页分块 `P01`–`P04`、4 次 Wayback CDX `A01`–`A04`、4 次 Wayback 回放 `AR01`–`AR02`）：
+
+1. **安卡拉商会（ATO）公开路径边界**：
+   - `atonet.org.tr/Komite/8` 证实第 8 信息技术委员会存在；公开名册 `KomiteListe?komiteKodu=8` 页脚显示共 **6,695 条、第 1–20 条／335 页**，仅见第 1 页前 20 条且未见目标。工具 `hasMore=false` 仅代表当前页抽取块结束，**不能证明目标不在其余 334 页或不是 ATO 会员**。
+   - `ticaret-noktası/üye-bilgileri` 跳转链接指向 `portal.atonet.org.tr/.../login.htm`，未点击或登录。
+   - Wayback CDX（限定 `to=20261026` 参数）对 `KomiteListe?komiteKodu=8` 返回空 `[]`。
+2. **官网隐私页与 2021／2023 Wayback 历史回放**：
+   - 现页 `/privacy-policy/?lang=en`（P04）与 Wayback `2021-04-11 19:01:59 UTC`（AR01）、`2023-02-03 04:19:46 UTC`（AR02）的 `/gizlilik-politikasi/` 均在同一文本中混用复数 `Angora Networks Bilişim Teknolojileri A.Ş.` 与单数 `ANGORA NETWORKS BİLİŞİM TEKNOLOJİ A.Ş`／`Teknoloji A.Ş.`。该拼写混用至少可回溯至 2021 年归档，属同站延续自述，非独立多源或工商原证，亦不能调和与 Find 候选全称的差异。
+3. **官方机构公开检索与近名防混**：
+   - `resmigazete.gov.tr`、`kik.gov.tr`、`sanayi.gov.tr`、`ticaretsicil.gov.tr`、`turkpatent.gov.tr` 搜索均零结果，`rekabet.gov.tr` 与 `tubitak.gov.tr` 仅见无关企业决议或动物学术论文（索引零命中不等于实体不存在）。
+   - 搜索出现的 `angoratd.com`（载 `468722`）属近名不同域名网站，未关联 Angora Networks 完整商号，已严格隔离，严禁套用。Find 条目仍对访客隐藏登记号。
+
+主要交付件：
+- [r120 主报告](ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/08-customer-pipeline/189-angora-ato-and-privacy-history-evidence-r120.md)
+- [r120 订单附录](ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/09-orders/120-angora-orders-dossier-2026-10-21.r120-appendix.md)／[主体映射](ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/09-orders/120-angora-orders-master-2026-10-21.mapping-r120.md)
+- [r120 来源目录与说明](ingest/angora-1__arena-01a0ce39__5acb613/106-source-evidence-r120/README.md)／[单主体备忘](ingest/angora-1__arena-01a0ce39__5acb613/107-followup-angora-r120/angora-networks.md)／[r120 审计](ingest/angora-1__arena-01a0ce39__5acb613/108-audit-r120.md)
+
+---
+
+### 三、未能入库材料、验证与提交边界
+
+- **未入库或受保护材料**：`.arena/r119-private-withheld/` 中的未删节搜索变体禁止公开、未暂存、未推送且被平台快照排除；48 次请求均为人工保护性摘要／摘录或零结果转录，无原始 HTML／PDF 或完整搜索 JSON；ATO 第 2–335 页、P01 块 2–6、需登录门户（`portal.atonet.org.tr`、`ticaretsicil.gov.tr`）均未取得；所有既有 PASS（包括不抓官网产品 PDF）、不联系客户继续有效；Gmail／Drive 本轮开启但未读取或操作任何账户数据。
+- **读取顺序诚实说明**：r120 初期曾先查看部分旧目录与命中行再建立重读清单，随后先列后重读 **12/12、70,982 bytes** 并流式抽检 4/4（`crosscheck-result.json`），该补救不追认初次阅读顺序合规。
+- **验证与推送**：`validate_r120.py` 先列后读 **175/175** 路径（256,379 bytes）、抽检 **30/30**、启发式隐私扫描 0 命中、253 条本地链接有效；`ledger_capture_r120.py` 新增 225 条入账收据（171 source、48 request event、6 issue/verification event）；`tools/test_constitution_ledger.py` **34/34** 通过；快照 `37beef908bb944729a0c11c5e9785cac` 核验 **805 条记录／806 个载荷文件**（1 条保留既往失败，0 错误）。限定暂存 661 个文件（1,766,359 bytes，排除 `.arena/`）已在当前分支 `arena/5da004bd-angora` 提交为 **`9abadd17c2eb2201edc2f60a482b195a43202df0`**，推送至远端并通过 `git ls-remote` 核对一致。哈希、测试与扫描只覆盖各自限定范围，不证明外部网页真实性或绝对无遗漏；本条最终答复将在下一轮按消息单独补录。

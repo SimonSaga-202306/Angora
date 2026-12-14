@@ -1,0 +1,16 @@
+path,listed_bytes,method,classification
+ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/entry-inventory-after-full-read.csv,210395,supplied_file,entry_safety
+ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/recovery-summary.json,722,supplied_file,entry_safety
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/chunk-0.visible.manual.md,478,tool_visible_transcription,time_reference
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/response-metadata.json,577,supplied_file,time_reference
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/review-scope-before-read.csv,16836,supplied_file,review_scope
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/review-inventory-after-read.csv,24806,supplied_file,review_inventory
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch1-ewind-website-capture.md,5964,tool_visible_transcription,r121_batch1_capture
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch2-ewind-channels-and-yifengda-capture.md,5126,tool_visible_transcription,r121_batch2_capture
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch3-angora-and-prior-work-capture.md,5336,tool_visible_transcription,r121_batch3_capture
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/request-outcomes.csv,26579,supplied_file,r121_request_table
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/request-outcomes-summary.json,325,supplied_file,r121_request_summary
+ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/source-catalog.csv,2921,supplied_file,r121_source_catalog
+ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/06-competitors/129-ewind-dec2026-site-rebuild-and-yifengda-entity-2026-12-14.md,8927,supplied_file,r121_workstation_report
+ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/08-customer-pipeline/190-angora-dec2026-elder-finalist-and-r121-verification-2026-12-14.md,6210,supplied_file,r121_workstation_report
+ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/00-TASK-STATUS.md,229083,supplied_file,r121_workstation_status

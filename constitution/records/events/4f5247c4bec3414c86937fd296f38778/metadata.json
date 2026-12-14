@@ -1,0 +1,23 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "4f5247c4bec3414c86937fd296f38778",
+  "type": "event",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:22:24.134347+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "supplied_file",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "constitution/issues/r121-application-state-and-reset.md",
+  "supersedes_record_id": null,
+  "note": "r121 \u5165\u573a\u6c99\u7bb1\u91cd\u7f6e\u6062\u590d\u81f3 9abadd1\u30012026-12-14 UTC \u65f6\u95f4\u8fdb\u5c55\u3001\u4ee5\u53ca gmail \u5173\u95ed / google_drive \u5f00\u542f\u72b6\u6001\u8bb0\u5f55\u3002",
+  "event_kind": "reset_and_app_state",
+  "outcome": "copied",
+  "files": {
+    "event.bin": {
+      "bytes": 1506,
+      "sha256": "4de6e894baa535ce6c06e210dd8a7058a4ddf5d10cad3a814d71b76f8dd541bc"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "base_commit_on_reset": "691123abc7462489146cece19b81b4f917b58646",
+  "ff_target_remote": "origin/arena/5da004bd-angora",
+  "head_after_ff": "9abadd17c2eb2201edc2f60a482b195a43202df0",
+  "local_untracked_prelisted_and_read": 868,
+  "local_untracked_total_bytes": 46015150,
+  "unbacked_count_against_remote": 0,
+  "stash_commit": "e6c2b97593687c0a17282631f95af2edff4349dd",
+  "stash_third_parent_tree": "553aa1924b9e8144b7927961b901ee3175e4eea1",
+  "stash_third_parent_verified_blobs": 868,
+  "stash_kept_unpopped": true,
+  "note": "All 868 local untracked files matched 836 same-path and 32 protected-path blobs already on origin/arena/5da004bd-angora; stash retained additionally and not relied on as sole backup."
+}

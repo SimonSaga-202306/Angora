@@ -1,0 +1,23 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "e96e1c514cfd4fe0b284dd5e32612c26",
+  "type": "event",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:33:11.866232+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "supplied_file",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "/home/user/Angora/ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/recovery-summary.json",
+  "supersedes_record_id": null,
+  "note": "r121 sandbox reset safety recovery summary; 868 untracked files preserved via stash e6c2b975 and verified against origin/arena/5da004bd-angora.",
+  "event_kind": "reset_recovery_verification",
+  "outcome": "copied",
+  "files": {
+    "event.bin": {
+      "bytes": 722,
+      "sha256": "1ef2c8b8d702e946519d72dd28ecde71f6962ce209043765fa5ea3fbcbc9b16f"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "d539923a106d4970a781eedbd1d0ee48",
+  "type": "source",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:33:05.931645+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "supplied_file",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "/home/user/Angora/ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/response-metadata.json",
+  "supersedes_record_id": null,
+  "note": "r121 separate file; time_reference; local file copied byte-for-byte; does not imply raw upstream HTTP bytes unless stated. Session date 2026-12-14 UTC.",
+  "original_relative_path": "ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/response-metadata.json",
+  "source_uri": null,
+  "outcome": "copied",
+  "files": {
+    "files/ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/response-metadata.json": {
+      "bytes": 577,
+      "sha256": "5edfcd643111cd5e9e43e7a93f1dba9238ae611930c314ccedfcb858cb0f9a01"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "B1-33",
+  "kind": "fetch_page",
+  "status": "success",
+  "target": "https://www.ewindnet.com/news/",
+  "actual_request_time": null,
+  "observed_session_date_utc": "2026-12-14",
+  "evidence_path": "ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch1-ewind-website-capture.md"
+}

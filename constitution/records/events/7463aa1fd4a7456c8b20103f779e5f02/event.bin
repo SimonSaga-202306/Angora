@@ -1,0 +1,9 @@
+{
+  "id": "T01",
+  "kind": "fetch_page",
+  "status": "success",
+  "target": "https://time.is/Beijing?view=angora-r121",
+  "actual_request_time": null,
+  "observed_session_date_utc": "2026-12-14",
+  "evidence_path": "ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/chunk-0.visible.manual.md"
+}

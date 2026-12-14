@@ -1,0 +1,13 @@
+source_id,source,local_path,form,limits
+R121-S01,time.is 北京时钟参考,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/chunk-0.visible.manual.md,网页时钟工具可见转录,2026-12-14 17:21:56 CST / 09:21:56 UTC 锚点；非原始 HTML
+R121-S02,time.is 响应元数据,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/time-reference/time.is/Beijing/response-metadata.json,元数据结构化记录,同上
+R121-S03,Batch 1 Ewind 官网改版与产品捕获,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch1-ewind-website-capture.md,工具可见页面摘要汇总,记录 43 次官网与云平台抓取引文；产品全页仍未逐页抓取 361 SKU
+R121-S04,Batch 2 Ewind 外部渠道、提单与翼丰达工商捕获,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch2-ewind-channels-and-yifengda-capture.md,工具可见页面与搜索摘要汇总,含 Apple App Store 官方开发商 深圳翼丰达科技有限公司 及 1688/88查/Volza/Nokta/VIATEC
+R121-S05,Batch 3 Angora ELDER 20强、TET 名册与排雷捕获,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/batch3-angora-and-prior-work-capture.md,工具可见页面与搜索摘要汇总,严守零下载 Angora 产品 PDF 红线；ticaretsicil 仍强制 e-Devlet
+R121-S06,r121 入场安全校验与保留 stash 清单,ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/entry-inventory-after-full-read.csv,本地只读校验清单,868 个未跟踪文件哈希全部校验通过
+R121-S07,r121 复盘核读前清单,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/review-scope-before-read.csv,本地预列范围清单,117 项既有文件先列范围
+R121-S08,r121 复盘核读后校验清单,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/review-inventory-after-read.csv,本地读后哈希清单,117/117 项读取后 SHA-256 一致
+R121-S09,r121 请求结果汇总表,ingest/angora-1__arena-01a0ce39__5acb613/110-source-evidence-r121/request-outcomes.csv,本地派生结构化台账,覆盖全部 74 次 r121 请求
+R121-S10,r121 Ewind 改版与翼丰达主体专题报告,ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/06-competitors/129-ewind-dec2026-site-rebuild-and-yifengda-entity-2026-12-14.md,工作区竞品研究报告,基于 R121-S03/S04 一手证据综合
+R121-S11,r121 Angora ELDER 20强与疑点结案报告,ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/08-customer-pipeline/190-angora-dec2026-elder-finalist-and-r121-verification-2026-12-14.md,工作区客户研究报告,基于 R121-S05 一手证据综合
+R121-S12,工作台总状态台账更新,ingest/angora-1__arena-01a0ce39__5acb613/01-text-verbatim/workstation/00-TASK-STATUS.md,工作区总台账（新增 DD 行）,仅追加 r121 轮次结论，不改动历史轮次

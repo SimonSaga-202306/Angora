@@ -1,0 +1,9 @@
+{
+  "total_requests": 95,
+  "fetch_page": 79,
+  "fetch_page_success": 68,
+  "fetch_page_failed": 11,
+  "web_search": 16,
+  "web_search_success": 16,
+  "limits": "All records store tool-visible text summaries or protected captures, not raw HTTP bytes. Angora product PDFs, INFO.rar, and customer outreach remain untouched."
+}

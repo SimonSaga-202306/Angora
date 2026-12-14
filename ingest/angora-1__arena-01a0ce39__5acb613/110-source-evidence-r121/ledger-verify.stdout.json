@@ -1,0 +1,13 @@
+{
+  "outcome": "ok",
+  "records_checked": 921,
+  "payload_files_checked": 922,
+  "records_with_logged_failures": 1,
+  "snapshot": {
+    "id": "e4aface859134901bedd265048cff118",
+    "baseline_files": 1843,
+    "new_files_since_snapshot": []
+  },
+  "errors": [],
+  "limitation": "hashes check local bytes, not truth or completeness; pin snapshots in Git or another trusted system"
+}

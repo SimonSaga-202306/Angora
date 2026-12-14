@@ -1,0 +1,24 @@
+{
+  "schema": "constitution-ledger/v1",
+  "id": "4267dca496394de7ade9304666b99aee",
+  "type": "source",
+  "event_at_beijing": null,
+  "event_time_source": null,
+  "event_time_input_original": null,
+  "recorded_at_beijing_unverified": "2026-12-14T17:32:44.335203+08:00",
+  "clock_provenance": "system wall clock, Asia/Shanghai; synchronization and event time unverified",
+  "capture_method": "supplied_file",
+  "fidelity": "exact copy of supplied input only; upstream completeness and protocol bytes are not assumed",
+  "input_path": "/home/user/Angora/ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/entry-inventory-after-full-read.csv",
+  "supersedes_record_id": null,
+  "note": "r121 separate file; entry_safety; local file copied byte-for-byte; does not imply raw upstream HTTP bytes unless stated. Session date 2026-12-14 UTC.",
+  "original_relative_path": "ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/entry-inventory-after-full-read.csv",
+  "source_uri": null,
+  "outcome": "copied",
+  "files": {
+    "files/ingest/angora-1__arena-01a0ce39__5acb613/109-entry-safety-r121/entry-inventory-after-full-read.csv": {
+      "bytes": 210395,
+      "sha256": "f299599e2482dc0ac081039a8da109824bd3a38ad1c3266ffee4d99fbdb1e74e"
+    }
+  }
+}
